@@ -27,5 +27,7 @@ In order to debug the code on your personal computer, you'll still have to conne
 `python -m epibox`
 
 _WARNING: Every time you make a change on the code, you'll have to uninstall and install the package again:_
-`pip uninstall epibox``
+
+`pip uninstall epibox`
+
 `pip install .`
