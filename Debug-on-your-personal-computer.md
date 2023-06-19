@@ -21,7 +21,7 @@ In order to debug the code on your personal computer, you'll still have to conne
 2. Create an environment (e.g. using conda or venv) and activate it
 
 3. Install the local version of PyEpiBOX:
-`pip install .``
+`pip install .`
 
 4. Run:
 `python -m epibox`
