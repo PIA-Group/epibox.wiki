@@ -30,3 +30,9 @@ In order to debug the code on your personal computer, you'll still have to conne
 Every time you make a change on the code, you'll have to either bump up the code version by running:
 
 `bump`
+
+Alternatively, if you don't want to constantly increase the version, you can run:
+
+`pip uninstall epibox`
+
+`pip install -e .`
