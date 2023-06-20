@@ -27,7 +27,7 @@ In order to debug the code on your personal computer, you'll still have to conne
 `python -m epibox`
 
 ## WARNING
-Every time you make a change on the code, you'll have to either bump up the code version by running:
+If you get an incompatibility warning after making a change in your code, you'll have to bump up the code version by running:
 
 `bump`
 
