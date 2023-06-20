@@ -31,7 +31,7 @@ If you get an incompatibility warning after making a change in your code, you'll
 
 `bump`
 
-Alternatively, if you don't want to constantly increase the version, you can run:
+Alternatively, you can run:
 
 `pip uninstall epibox`
 
